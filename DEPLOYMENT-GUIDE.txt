@@ -1,0 +1,26 @@
+DESI GOLD NATURALS – PUBLISHING CHECKLIST
+
+A. Free address + hosting
+1. Create/sign in to GitHub: https://github.com/
+2. Create a new repository named: desi-gold-naturals
+3. Upload the CONTENTS of this folder to the repository root. Do not upload the ZIP as a single file.
+4. Create/sign in to Cloudflare: https://dash.cloudflare.com/
+5. Open Workers & Pages > Create application > Pages > Connect to Git.
+6. Authorize GitHub and select desi-gold-naturals.
+7. Build settings:
+   Framework preset: Vite (if shown)
+   Production branch: main
+   Build command: npm run build
+   Build output directory: dist
+8. Click Save and Deploy. Your free URL will look like https://PROJECT-NAME.pages.dev/
+
+B. Add your own domain later
+1. Buy/register a domain such as desigoldnaturals.com from a registrar (domain registration is not normally free).
+2. In Cloudflare Workers & Pages, open your Pages project > Custom domains > Set up a custom domain.
+3. Enter the domain and follow the DNS/nameserver instructions shown by Cloudflare.
+4. Keep the pages.dev address as a free alternate address. Once DNS and SSL finish provisioning, test both addresses.
+
+IMPORTANT
+- Never share your GitHub or Cloudflare password, OTP, recovery code, or API token in chat.
+- The site code contains a WhatsApp enquiry/order link. Before publishing, confirm that the WhatsApp number, product prices, delivery terms, FSSAI details, GST claims, and all product/health claims shown on the site are correct and legally supportable.
+- A successful deployment is not the same as testing checkout/enquiry flows. Test on mobile and desktop after publishing.
