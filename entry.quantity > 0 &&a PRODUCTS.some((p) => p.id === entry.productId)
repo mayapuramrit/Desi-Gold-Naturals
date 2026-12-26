@@ -31,7 +31,7 @@ function loadInitialBag(): CartEntry[] {
         typeof entry?.productId === 'string' &&
         typeof entry?.quantity === 'number' &&
         entry.quantity > 0 &&
-        PRODUCTS.some((p) => p.id === entry.productId)
+PRODUCTS.some((p) => p.id === entry.productId)
     );
   } catch {
     return [];
