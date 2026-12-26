@@ -55,7 +55,7 @@ export const PRODUCTS: Product[] = [
     sizeLabel: '250 ml',
     name: 'Mayapur Amrit Ghee',
     subtitle: '250 ml Jar',
-    price: 450,
+    price: 449,
     idealFor: 'Everyday trial & small kitchens',
     packagingNote: 'Sealed glass jar with protective brass-toned cap',
     description:
