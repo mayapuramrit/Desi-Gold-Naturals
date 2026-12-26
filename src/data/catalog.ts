@@ -73,7 +73,7 @@ export const PRODUCTS: Product[] = [
     sizeLabel: '500 ml',
     name: 'Mayapur Amrit Ghee',
     subtitle: '500 ml Jar',
-    price: 850,
+    price: 849,
     idealFor: 'Regular family cooking',
     packagingNote: 'Wide-mouth premium jar for convenient spooning',
     description:
@@ -91,7 +91,7 @@ export const PRODUCTS: Product[] = [
     sizeLabel: '1 Litre',
     name: 'Mayapur Amrit Ghee',
     subtitle: '1 Litre Jar',
-    price: 1500,
+    price: 1499,
     idealFor: 'Value pack & bulk kitchens',
     packagingNote: 'Heavy-duty family jar suited for pantry storage',
     description:
