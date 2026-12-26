@@ -37,7 +37,10 @@ export function EnquirySection({
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [city, setCity] = useState('');
-  const [notes, setNotes] = useState('');
+const [address, setAddress] = useState('');
+const [pincode, setPincode] = useState('');
+const [notes, setNotes] = useState('');
+const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [receipt, setReceipt] = useState<SubmittedReceipt | null>(null);
   const [copied, setCopied] = useState(false);
